@@ -10,7 +10,7 @@ importers:
     dependencies:
       tako-sdk:
         specifier: ^1.4.0
-        version: 1.5.22
+        version: 1.5.23
       zod:
         specifier: ^4.0.0
         version: 4.4.3
@@ -820,8 +820,8 @@ packages:
     engines: {node: '>=16 || 14 >=14.17'}
     hasBin: true
 
-  tako-sdk@1.5.22:
-    resolution: {integrity: sha512-TXcR/+xgNRhHbdMVi1Gt4El/eN6Hz/lqy+oHrCg6IDAJdAiYI/cCqlyDXhRoZm0w/lhJy2R1A1BARigPlcozeQ==}
+  tako-sdk@1.5.23:
+    resolution: {integrity: sha512-IEv4RVh5zQytiCYdGYoHKxpJutG0Yec3UkDaQ55UVAPrXr4US3WXMKnF+8M2QNHA7fniTb6jIfenWhc7+EfUng==}
     engines: {node: '>=18'}
 
   thenify-all@1.6.0:
@@ -1571,7 +1571,7 @@ snapshots:
       tinyglobby: 0.2.17
       ts-interface-checker: 0.1.13
 
-  tako-sdk@1.5.22: {}
+  tako-sdk@1.5.23: {}
 
   thenify-all@1.6.0:
     dependencies:
